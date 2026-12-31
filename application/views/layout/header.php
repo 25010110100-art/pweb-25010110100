@@ -52,7 +52,12 @@
         <div class="sidebar-wrapper">
             <nav class="mt-2">
                 <ul class="nav sidebar-menu flex-column" data-lte-toggle="treeview" role="menu">
-                    <!-- Menu Kategori ditambahkan di Commit 04 -->
+                    <li class="nav-item">
+                        <a href="<?= site_url('kategori') ?>" class="nav-link <?= (isset($active) && $active === 'kategori') ? 'active' : '' ?>">
+                            <i class="nav-icon bi bi-tags"></i>
+                            <p>Kategori</p>
+                        </a>
+                    </li>
                     <!-- Menu Produk ditambahkan di Commit 05 -->
                 </ul>
             </nav>

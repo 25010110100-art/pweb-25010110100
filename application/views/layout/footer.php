@@ -9,17 +9,21 @@
     </footer>
 </div>
 
-<!-- JS Lokal (sesuaikan nama file jika berbeda di assets/js/) -->
+<!-- JS Lokal -->
 <script src="<?= base_url('assets/js/jquery.min.js') ?>"></script>
 <script src="<?= base_url('assets/js/bootstrap.bundle.min.js') ?>"></script>
 <script src="<?= base_url('assets/js/adminlte.min.js') ?>"></script>
 <script src="<?= base_url('assets/js/jquery.validate.min.js') ?>"></script>
-<script src="<?= base_url('assets/js/jquery.dataTables.min.js') ?>"></script>
+<script src="<?= base_url('assets/js/jquery.validate.id.min.js') ?>"></script>
+<script src="<?= base_url('assets/js/dataTables.min.js') ?>"></script>
 <script src="<?= base_url('assets/js/dataTables.bootstrap5.min.js') ?>"></script>
 <script src="<?= base_url('assets/js/sweetalert2.all.min.js') ?>"></script>
 <script src="<?= base_url('assets/js/select2.min.js') ?>"></script>
+<script src="<?= base_url('assets/js/select2.id.js') ?>"></script>
 <script src="<?= base_url('assets/js/summernote-bs5.min.js') ?>"></script>
+<script src="<?= base_url('assets/js/summernote-id-ID.min.js') ?>"></script>
 <script src="<?= base_url('assets/js/cropper.min.js') ?>"></script>
+<script src="<?= base_url('assets/js/app.js') ?>"></script>
 
 <?php if ($this->session->flashdata('success')): ?>
 <script>
