@@ -5,16 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= isset($title) ? html_escape($title) . ' - ' : '' ?>Lentera Pustaka</title>
 
-    <!-- CSS Lokal (sesuaikan nama file jika berbeda di assets/css/) -->
-    <link rel="stylesheet" href="<?= base_url('assets/css/bootstrap.min.css') ?>">
     <link rel="stylesheet" href="<?= base_url('assets/css/adminlte.min.css') ?>">
     <link rel="stylesheet" href="<?= base_url('assets/css/bootstrap-icons.min.css') ?>">
     <link rel="stylesheet" href="<?= base_url('assets/css/dataTables.bootstrap5.min.css') ?>">
-    <link rel="stylesheet" href="<?= base_url('assets/css/sweetalert2.min.css') ?>">
     <link rel="stylesheet" href="<?= base_url('assets/css/select2.min.css') ?>">
     <link rel="stylesheet" href="<?= base_url('assets/css/select2-bootstrap-5-theme.min.css') ?>">
     <link rel="stylesheet" href="<?= base_url('assets/css/summernote-bs5.min.css') ?>">
     <link rel="stylesheet" href="<?= base_url('assets/css/cropper.min.css') ?>">
+    <link rel="stylesheet" href="<?= base_url('assets/css/app.css') ?>">
 </head>
 <body class="layout-fixed sidebar-expand-lg bg-body-tertiary">
 <div class="app-wrapper">
@@ -28,8 +26,18 @@
                     </a>
                 </li>
             </ul>
-            <ul class="navbar-nav ms-auto">
-                <!-- Nama user & Logout ditambahkan di Commit 03 -->
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item me-3">
+                    <span class="nav-link fw-semibold">
+                        <i class="bi bi-person-circle me-1"></i>
+                        <?= html_escape($this->session->userdata('user_name')) ?>
+                    </span>
+                </li>
+                <li class="nav-item">
+                    <a href="<?= site_url('auth/logout') ?>" class="btn btn-outline-danger btn-sm">
+                        <i class="bi bi-box-arrow-right me-1"></i> Logout
+                    </a>
+                </li>
             </ul>
         </div>
     </nav>
